@@ -1,7 +1,7 @@
 {
-  "version": "22.0",
-  "build": "19092026",
-  "file": "Atualizacao_Backup_Center_v22.0.exe",
-  "url": "https://github.com/RogivanCardoso/Backup-Center_Update/releases/download/v22.0/Atualizacao_Backup_Center_v22.0.exe",
-  "notes": "✔ Atualização do servidor local de backup das DUW\n✔ Ajustes nos servidores ENM4 e ENM5\n✔ Atualização dos endereços dos servidores\n✔ Melhorias no sistema de atualização automática\n✔ Ajustes de estabilidade e compatibilidade"
+  "version": "23.0",
+  "build": "24122026",
+  "file": "Atualizacao_Backup_Center_v23.0.exe",
+  "url": "https://github.com/RogivanCardoso/Backup-Center_Update/releases/download/v23.0/Atualizacao_Backup_Center_v23.0.exe",
+  "notes": "✔ Nova identidade visual Backup Center PRO com logo HD e ícones atualizados\n✔ Módulos integrados: Backup MW, C6610, DXU/DUG (2G), SIU, Monitor BSC e OMR Monitor\n✔ Nova aba Credenciais MW centralizada em Configurações (Cofre Windows)\n✔ Correção do travamento em 'Verificando' e encerramento limpo no OMR Monitor\n✔ Limpeza automática de arquivos legados no atualizador (sem alterar o PACOTE BASICO)"
 }
