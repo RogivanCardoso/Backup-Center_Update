@@ -1,6 +1,6 @@
 {
-  "version": "23.1",
+  "version": "23.2",
   "build": "26122026",
-  "url": "https://github.com/RogivanCardoso/Backup-Center_Update/releases/download/v23.1/Atualizacao_Backup_Center_v23.1.exe",
-  "notes": "Licenca OMR isolada por usuario e fluxo guiado, nova tela de Configuracoes com Credenciais unificadas por modulo, padroes SIU/ELTEK/ORION com energia automatica ativa, modo foco e protecao de CN no Grafana, e exclusao de usuarios na Central ADM."
+  "url": "https://github.com/RogivanCardoso/Backup-Center_Update/releases/download/v23.2/Atualizacao_Backup_Center_v23.2.exe",
+  "notes": "Nova tela de Configuracoes (Credenciais em 1o plano com icones dos modulos), senhas mascaradas com botao Ver em MW e BSC, correcao do login OMR SPI no Backup MW e filtros de baixa criticidade desmarcados por padrao no OMR Monitor."
 }
