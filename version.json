@@ -1,6 +1,6 @@
 {
-  "version": "23.2",
-  "build": "26122026",
-  "url": "https://github.com/RogivanCardoso/Backup-Center_Update/releases/download/v23.2/Atualizacao_Backup_Center_v23.2.exe",
-  "notes": "Nova tela de Configuracoes (Credenciais em 1o plano com icones dos modulos), senhas mascaradas com botao Ver em MW e BSC, correcao do login OMR SPI no Backup MW e filtros de baixa criticidade desmarcados por padrao no OMR Monitor."
+  "version": "23.3",
+  "build": "28122026",
+  "url": "https://github.com/RogivanCardoso/Backup-Center_Update/releases/download/v23.3/Atualizacao_Backup_Center_v23.3.exe",
+  "notes": "Correcao definitiva da autenticacao no Portal OMR SPI (Backup MW e C6610) com botao Testar login e suporte a senhas personalizadas; consultas automaticas de energia (ELTEK/ORION) e pronuncia Cidade + Codigo ativadas por padrao no OMR Monitor."
 }
