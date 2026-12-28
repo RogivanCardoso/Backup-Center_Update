@@ -1,6 +1,6 @@
 {
-  "version": "23.4",
+  "version": "23.5",
   "build": "28122026",
-  "url": "https://github.com/RogivanCardoso/Backup-Center_Update/releases/download/v23.4/Atualizacao_Backup_Center_v23.4.exe",
-  "notes": "Inclusao de todos os motores Python do Backup MW no instalador (ceragon_prints, huawei_prints, mw_batch_collector, radio_browser_worker e modulos internos), corrigindo o erro de motor de coleta nao encontrado."
+  "url": "https://github.com/RogivanCardoso/Backup-Center_Update/releases/download/v23.5/Atualizacao_Backup_Center_v23.5.exe",
+  "notes": "Liberacao geral da Coleta de Prints (Ceragon IP-10/IP-20/IP-50 e Huawei OptiX RTN com Guia Assistida 12 etapas) e do Comissionamento Automatico/Assistido Ceragon IP-10 para todas as equipes de campo."
 }
