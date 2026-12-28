@@ -1,6 +1,6 @@
 {
-  "version": "23.3",
+  "version": "23.4",
   "build": "28122026",
-  "url": "https://github.com/RogivanCardoso/Backup-Center_Update/releases/download/v23.3/Atualizacao_Backup_Center_v23.3.exe",
-  "notes": "Correcao definitiva da autenticacao no Portal OMR SPI (Backup MW e C6610) com botao Testar login e suporte a senhas personalizadas; consultas automaticas de energia (ELTEK/ORION) e pronuncia Cidade + Codigo ativadas por padrao no OMR Monitor."
+  "url": "https://github.com/RogivanCardoso/Backup-Center_Update/releases/download/v23.4/Atualizacao_Backup_Center_v23.4.exe",
+  "notes": "Inclusao de todos os motores Python do Backup MW no instalador (ceragon_prints, huawei_prints, mw_batch_collector, radio_browser_worker e modulos internos), corrigindo o erro de motor de coleta nao encontrado."
 }
